@@ -1,38 +1,38 @@
 <Solution>
   <Folder Name="/Task0/">
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task0.V0/Tyuiu.IslamovDR.Sprint0.Task0.V0.csproj" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task0.V0/Tyuiu.IslamovDR.Sprint0.Task0.V0.csproj" Id="2e630afd-4749-489f-afc9-e9cd1417a9b4" />
   </Folder>
   <Folder Name="/Task1/">
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task1.V0/Tyuiu.IslamovDR.Sprint0.Task1.V0.csproj" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task1.V0/Tyuiu.IslamovDR.Sprint0.Task1.V0.csproj" Id="baa01d62-13ea-4b32-a5c4-c502935788ac" />
   </Folder>
   <Folder Name="/Task2/">
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task2.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task2.V0.Lib.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task2.V0.Test/Tyuiu.IslamovDR.Sprint0.Task2.V0.Test.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task2.V0/Tyuiu.IslamovDR.Sprint0.Task2.V0.csproj" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task2.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task2.V0.Lib.csproj" Id="cf5c1b2d-89bc-493e-9841-c3c91d57b45d" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task2.V0.Test/Tyuiu.IslamovDR.Sprint0.Task2.V0.Test.csproj" Id="3bd83b18-37fc-42b1-ac88-43468a5c70f8" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task2.V0/Tyuiu.IslamovDR.Sprint0.Task2.V0.csproj" Id="cb89a478-42eb-4c9c-816f-ed0ca972dced" />
   </Folder>
   <Folder Name="/Task3/">
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task3.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task3.V0.Lib.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task3.V0.Test/Tyuiu.IslamovDR.Sprint0.Task3.V0.Test.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task3.V0/Tyuiu.IslamovDR.Sprint0.Task3.V0.csproj" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task3.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task3.V0.Lib.csproj" Id="1b00d0c4-e684-4cb7-b57c-69154d854d51" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task3.V0.Test/Tyuiu.IslamovDR.Sprint0.Task3.V0.Test.csproj" Id="a90efb4d-af1f-4420-b4a1-39e30239aef7" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task3.V0/Tyuiu.IslamovDR.Sprint0.Task3.V0.csproj" Id="058b4ba6-83eb-4a52-9658-2cdbb2d3cdca" />
   </Folder>
   <Folder Name="/Task4/">
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task4.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task4.V0.Lib.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task4.V0.Test/Tyuiu.IslamovDR.Sprint0.Task4.V0.Test.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task4.V0/Tyuiu.IslamovDR.Sprint0.Task4.V0.csproj" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task4.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task4.V0.Lib.csproj" Id="660682bd-5fe0-45c5-9f1f-cea82ff517f8" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task4.V0.Test/Tyuiu.IslamovDR.Sprint0.Task4.V0.Test.csproj" Id="2b0cb5ab-479c-4845-841b-6dafe4c5629a" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task4.V0/Tyuiu.IslamovDR.Sprint0.Task4.V0.csproj" Id="9641bdfd-e24d-4668-96c2-9eacefdc7e23" />
   </Folder>
   <Folder Name="/Task5/">
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task5.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task5.V0.Lib.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task5.V0.Test/Tyuiu.IslamovDR.Sprint0.Task5.V0.Test.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task5.V0/Tyuiu.IslamovDR.Sprint0.Task5.V0.csproj" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task5.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task5.V0.Lib.csproj" Id="db24f607-2857-431d-8816-8b1a96bd7ad2" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task5.V0.Test/Tyuiu.IslamovDR.Sprint0.Task5.V0.Test.csproj" Id="6d9fa147-18b9-4c90-aea7-3d9517953923" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task5.V0/Tyuiu.IslamovDR.Sprint0.Task5.V0.csproj" Id="42ed31b7-aeee-4b88-8c65-78327a786bbc" />
   </Folder>
   <Folder Name="/Task6/">
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task6.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task6.V0.Lib.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task6.V0.Test/Tyuiu.IslamovDR.Sprint0.Task6.V0.Test.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task6.V0/Tyuiu.IslamovDR.Sprint0.Task6.V0.csproj" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task6.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task6.V0.Lib.csproj" Id="24d75330-1d22-4d3c-8d19-7a012a58d807" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task6.V0.Test/Tyuiu.IslamovDR.Sprint0.Task6.V0.Test.csproj" Id="3040249f-dbcd-41b8-8052-232fb5389cf0" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task6.V0/Tyuiu.IslamovDR.Sprint0.Task6.V0.csproj" Id="c032d1f0-4936-40c7-8ad5-cf3afd88017a" />
   </Folder>
   <Folder Name="/Task7/">
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task7.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task7.V0.Lib.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task7.V0.Test/Tyuiu.IslamovDR.Sprint0.Task7.V0.Test.csproj" />
-    <Project Path="Tyuiu.IslamovDR.Sprint0.Task7.V0/Tyuiu.IslamovDR.Sprint0.Task7.V0.csproj" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task7.V0.Lib/Tyuiu.IslamovDR.Sprint0.Task7.V0.Lib.csproj" Id="89f77498-ad2a-41c1-944d-0f6536be4d5c" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task7.V0.Test/Tyuiu.IslamovDR.Sprint0.Task7.V0.Test.csproj" Id="b88b1f9c-f253-41e2-9219-b7eb575a3118" />
+    <Project Path="Tyuiu.IslamovDR.Sprint0.Task7.V0/Tyuiu.IslamovDR.Sprint0.Task7.V0.csproj" Id="02dc7371-c4b7-4acf-b439-11a1d5b104ef" />
   </Folder>
 </Solution>
